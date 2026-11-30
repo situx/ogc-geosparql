@@ -7,7 +7,7 @@ on:
       - main
       - 13buildingblocks
 
-permissions:
+permissions: 
   contents: write
   pages: write
   id-token: write
