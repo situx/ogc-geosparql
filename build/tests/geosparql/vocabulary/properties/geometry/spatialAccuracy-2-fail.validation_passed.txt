@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.vocabulary.properties.geometry - GeoSPARQL Geometry Properties
-Generated 2026-11-30T10:48:24.263389+00:00
+Generated 2026-11-30T16:20:51.537018+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -14,15 +14,15 @@ Validation result for _sources/vocabulary/properties/geometry/rules.shacl: 1 vio
 ** Validation error **
 Violation (sh:MaxCountConstraintComponent):
   Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasMetricSpatialAccuracy-one-sub>
-  Focus node: _:n5e1e127dce4449c08d0f949714797a70b1
+  Focus node: _:n0536176801b0454ebe2c2e7ac2541c25b1
   Result path: geo:hasMetricSpatialAccuracy
   Message: A geo:Geometry node should have maximum of one outgoing geo:hasMetricSpatialAccuracy.
 Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
  - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*
- - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*
- - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*
- - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*
  - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry
+ - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*
+ - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*
+ - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*
 
 === End SHACL ===
 

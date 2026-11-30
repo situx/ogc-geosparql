@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.vocabulary.properties.feature - GeoSPARQL Feature Properties
-Generated 2026-11-30T10:48:24.112190+00:00
+Generated 2026-11-30T16:20:51.389815+00:00
 === Files ===
 Using examples/hasDefaultGeometry.ttl from examples
 Output Turtle example_2_1.ttl kept as provided

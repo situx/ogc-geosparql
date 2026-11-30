@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.geof.topo.sf - GeoSPARQL Topological Query Functions: Simple Features
-Generated 2026-11-30T10:48:23.486821+00:00
+Generated 2026-11-30T16:20:50.784973+00:00
 === Turtle ===
 
 ** Validation error **

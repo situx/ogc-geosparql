@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.geosparql.vocabulary.properties.geometry - GeoSPARQL Geometry Properties",
   "bblockName": "GeoSPARQL Geometry Properties",
   "bblockId": "ogc.geosparql.vocabulary.properties.geometry",
-  "generated": "2026-11-30T10:48:24.379960+00:00",
+  "generated": "2026-11-30T16:20:51.647202+00:00",
   "result": true,
   "items": [
     {
@@ -69,23 +69,23 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": [
                     "<http://should-be-a-literal.com/thing/x>"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: <http://should-be-a-literal.com/thing/x>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: <http://should-be-a-literal.com/thing/x>\n"
             }
           ]
         }
@@ -129,23 +129,23 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": [
                     "<http://example.com/feature/a>/geo:hasGeometry/geo:asWKT"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: <http://example.com/feature/a>/geo:hasGeometry/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: <http://example.com/feature/a>/geo:hasGeometry/geo:asWKT\n"
             }
           ]
         }
@@ -197,7 +197,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n5bbf539b369f401da4bf68b1299c5db7b1",
+              "focusNode": "n009ff91de37f48ba968059c715be774cb1",
               "resultPath": "geo:isEmpty",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one-sub",
@@ -207,7 +207,7 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one-sub>\n  Focus node: _:n5bbf539b369f401da4bf68b1299c5db7b1\n  Result path: geo:isEmpty\n  Message: A geo:Geometry node should have maximum of one outgoing geo:isEmpty property."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one-sub>\n  Focus node: _:n009ff91de37f48ba968059c715be774cb1\n  Result path: geo:isEmpty\n  Message: A geo:Geometry node should have maximum of one outgoing geo:isEmpty property."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
@@ -215,7 +215,7 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
@@ -223,15 +223,15 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -275,7 +275,7 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
@@ -283,15 +283,15 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -343,7 +343,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n38e2d9acf5694bc4b8aa5aa8e9db676ab1",
+              "focusNode": "n6225c2452aeb4d1e8f9b5b324fd30ec8b1",
               "resultPath": "geo:isSimple",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one-sub",
@@ -353,7 +353,7 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one-sub>\n  Focus node: _:n38e2d9acf5694bc4b8aa5aa8e9db676ab1\n  Result path: geo:isSimple\n  Message: A geo:Geometry node should have a maximum one outgoing geo:isSimple property."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one-sub>\n  Focus node: _:n6225c2452aeb4d1e8f9b5b324fd30ec8b1\n  Result path: geo:isSimple\n  Message: A geo:Geometry node should have a maximum one outgoing geo:isSimple property."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
@@ -361,23 +361,23 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -421,23 +421,23 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -489,7 +489,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "nc4666ea622b24b0a97428113862b4a89b1",
+              "focusNode": "na3eac493af6545709df354df0ebe3a67b1",
               "resultPath": "geo:hasSpatialAccuracy",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one-sub",
@@ -499,7 +499,7 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one-sub>\n  Focus node: _:nc4666ea622b24b0a97428113862b4a89b1\n  Result path: geo:hasSpatialAccuracy\n  Message: A geo:Geometry node should have maximum of one outgoing geo:hasSpatialAccuracy property."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one-sub>\n  Focus node: _:na3eac493af6545709df354df0ebe3a67b1\n  Result path: geo:hasSpatialAccuracy\n  Message: A geo:Geometry node should have maximum of one outgoing geo:hasSpatialAccuracy property."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
@@ -507,23 +507,23 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -575,7 +575,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n5e1e127dce4449c08d0f949714797a70b1",
+              "focusNode": "n0536176801b0454ebe2c2e7ac2541c25b1",
               "resultPath": "geo:hasMetricSpatialAccuracy",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasMetricSpatialAccuracy-one-sub",
@@ -585,7 +585,7 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasMetricSpatialAccuracy-one-sub>\n  Focus node: _:n5e1e127dce4449c08d0f949714797a70b1\n  Result path: geo:hasMetricSpatialAccuracy\n  Message: A geo:Geometry node should have maximum of one outgoing geo:hasMetricSpatialAccuracy."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasMetricSpatialAccuracy-one-sub>\n  Focus node: _:n0536176801b0454ebe2c2e7ac2541c25b1\n  Result path: geo:hasMetricSpatialAccuracy\n  Message: A geo:Geometry node should have maximum of one outgoing geo:hasMetricSpatialAccuracy."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
@@ -593,23 +593,23 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -653,23 +653,23 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -721,7 +721,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n07c835855a064f8eb0fae3762a2ceb59b1",
+              "focusNode": "nd0eaa18663724e1f97fdbaac0104ae58b1",
               "resultPath": "geo:hasSpatialResolution",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one-sub",
@@ -731,7 +731,7 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one-sub>\n  Focus node: _:n07c835855a064f8eb0fae3762a2ceb59b1\n  Result path: geo:hasSpatialResolution\n  Message: A geo:Geometry node should have maximum of one outgoing geo:hasSpatialResolution property."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one-sub>\n  Focus node: _:nd0eaa18663724e1f97fdbaac0104ae58b1\n  Result path: geo:hasSpatialResolution\n  Message: A geo:Geometry node should have maximum of one outgoing geo:hasSpatialResolution property."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
@@ -741,21 +741,21 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -807,7 +807,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n71d3cc69720646dfb41b3d587b5ca4cdb1",
+              "focusNode": "n1ccd84bc5e604420878b3df12cbd812bb1",
               "resultPath": "geo:hasMetricSpatialResolution",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasMetricSpatialResolution-one-sub",
@@ -817,7 +817,7 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasMetricSpatialResolution-one-sub>\n  Focus node: _:n71d3cc69720646dfb41b3d587b5ca4cdb1\n  Result path: geo:hasMetricSpatialResolution\n  Message: A geo:Geometry node should have maximum of one outgoing geo:hasMetricSpatialResolution property."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasMetricSpatialResolution-one-sub>\n  Focus node: _:n1ccd84bc5e604420878b3df12cbd812bb1\n  Result path: geo:hasMetricSpatialResolution\n  Message: A geo:Geometry node should have maximum of one outgoing geo:hasMetricSpatialResolution property."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/rules.shacl",
@@ -827,21 +827,21 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -887,21 +887,21 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: *none*\n"
             }
           ]
         }
@@ -965,25 +965,25 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": [
                     "ex:MyGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": [
                     "ex:MyGeom/geo:asWKT"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: ex:MyGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: ex:MyGeom/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: ex:MyGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: ex:MyGeom/geo:asWKT\n"
             }
           ]
         }
@@ -1047,7 +1047,7 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
@@ -1055,17 +1055,17 @@
                     "ex:MyGeom"
                   ]
                 },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                  "nodes": []
+                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": [
                     "ex:MyGeom/geo:asWKT"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: ex:MyGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: ex:MyGeom/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: ex:MyGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: ex:MyGeom/geo:asWKT\n"
             }
           ]
         }
@@ -1129,25 +1129,25 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": [
                     "ex:MyGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": [
                     "ex:MyGeom/geo:asWKT"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: ex:MyGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: ex:MyGeom/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: ex:MyGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: ex:MyGeom/geo:asWKT\n"
             }
           ]
         }
@@ -1211,23 +1211,23 @@
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>": {
                   "nodes": [
                     "ex:MyPlaceGeom/geo:hasSerialization"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: ex:MyPlaceGeom/geo:hasSerialization\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal>: ex:MyPlaceGeom/geo:hasSerialization\n"
             }
           ]
         }
