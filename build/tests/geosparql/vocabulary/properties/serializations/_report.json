@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.geosparql.vocabulary.properties.serializations - GeoSPARQL Ontology: Serializations",
   "bblockName": "GeoSPARQL Ontology: Serializations",
   "bblockId": "ogc.geosparql.vocabulary.properties.serializations",
-  "generated": "2026-11-30T10:43:00.561938+00:00",
+  "generated": "2026-11-30T10:48:24.782962+00:00",
   "result": true,
   "items": [
     {
@@ -40,18 +40,29 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
                   "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asDGGS"
+                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
@@ -59,29 +70,18 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asDGGS"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asDGGS\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asDGGS\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -133,7 +133,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "nfb497d8a36184884b16796dca8d531e0b1",
+              "focusNode": "nfdf1b9477d5b4962a2b1d59226b59fbeb1",
               "resultPath": "geo:asGeoJSON",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#PatternConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content-sub-start",
@@ -143,18 +143,17 @@
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:PatternConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content-sub-start>\n  Focus node: _:nfb497d8a36184884b16796dca8d531e0b1\n  Result path: geo:asGeoJSON\n  Value: \"\"\"\\r\n            <gml:Point\\r\n                    srsName=\"http://www.opengis.net/def/crs/OGC/1.3/CRS84\"\\r\n                    xmlns:gml=\"http://www.opengis.net/ont/gml\">\\r\n                <gml:pos>-83.38 33.95</gml:pos>\\r\n            </gml:Point>\\r\n            \"\"\"^^geo:geoJSONLiteral\n  Message: The content of an RDF literal with an incoming geo:asGeoJSON relation must conform to a well-formed GeoJSON geometry string, as defined by its official specification."
+              "message": "Violation (sh:PatternConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content-sub-start>\n  Focus node: _:nfdf1b9477d5b4962a2b1d59226b59fbeb1\n  Result path: geo:asGeoJSON\n  Value: \"\"\"\\r\n            <gml:Point\\r\n                    srsName=\"http://www.opengis.net/def/crs/OGC/1.3/CRS84\"\\r\n                    xmlns:gml=\"http://www.opengis.net/ont/gml\">\\r\n                <gml:pos>-83.38 33.95</gml:pos>\\r\n            </gml:Point>\\r\n            \"\"\"^^geo:geoJSONLiteral\n  Message: The content of an RDF literal with an incoming geo:asGeoJSON relation must conform to a well-formed GeoJSON geometry string, as defined by its official specification."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGeoJSON"
+                  ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
@@ -162,34 +161,35 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                  "nodes": []
+                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGeoJSON"
-                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGeoJSON\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGeoJSON\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -230,13 +230,12 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGeoJSON"
+                  ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
@@ -244,34 +243,35 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                  "nodes": []
+                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGeoJSON"
-                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGeoJSON\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGeoJSON\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -323,7 +323,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n79de6abae24f418f8252c22f5c0db5bbb1",
+              "focusNode": "nb84ced0241fe42f2a30b7f3653e8d193b1",
               "resultPath": "geo:asGML",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#PatternConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content-sub-start",
@@ -333,37 +333,20 @@
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:PatternConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content-sub-start>\n  Focus node: _:n79de6abae24f418f8252c22f5c0db5bbb1\n  Result path: geo:asGML\n  Value: \"{\\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [-83.38,33.95]}\"^^geo:gmlLiteral\n  Message: The content of an RDF literal with an incoming geo:asGML relation must conform to a well-formed GML geometry XML string, as defined by its official specification."
+              "message": "Violation (sh:PatternConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content-sub-start>\n  Focus node: _:nb84ced0241fe42f2a30b7f3653e8d193b1\n  Result path: geo:asGML\n  Value: \"{\\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [-83.38,33.95]}\"^^geo:gmlLiteral\n  Message: The content of an RDF literal with an incoming geo:asGML relation must conform to a well-formed GML geometry XML string, as defined by its official specification."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
-                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGML"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
@@ -371,15 +354,32 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
+                  ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -420,32 +420,15 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
-                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGML"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
@@ -453,15 +436,32 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
+                  ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asGML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -513,7 +513,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n6569f7a95dc04659a90a731a84953d36b1",
+              "focusNode": "n715f5a68359b462a8cc0aa8ed12cac1bb1",
               "resultPath": "geo:asKML",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#PatternConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content-sub-start",
@@ -523,12 +523,27 @@
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:PatternConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content-sub-start>\n  Focus node: _:n6569f7a95dc04659a90a731a84953d36b1\n  Result path: geo:asKML\n  Value: \"{\\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [-83.38,33.95]}\"^^geo:kmlLiteral\n  Message: The content of an RDF literal with an incoming geo:asKML relation must conform to a well-formed KML geometry XML string, as defined by its official specification."
+              "message": "Violation (sh:PatternConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content-sub-start>\n  Focus node: _:n715f5a68359b462a8cc0aa8ed12cac1bb1\n  Result path: geo:asKML\n  Value: \"{\\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [-83.38,33.95]}\"^^geo:kmlLiteral\n  Message: The content of an RDF literal with an incoming geo:asKML relation must conform to a well-formed KML geometry XML string, as defined by its official specification."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
@@ -536,21 +551,12 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asKML"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
@@ -558,18 +564,12 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asKML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asKML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -610,7 +610,22 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
@@ -618,21 +633,12 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asKML"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
@@ -640,18 +646,12 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asKML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asKML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -703,7 +703,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "nb93abfeee4084ad4b9798f27e4db6dc0b1",
+              "focusNode": "nf45f31e269ce4321b97730a8ca27db8cb1",
               "resultPath": "geo:asWKT",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#PatternConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content-sub-start",
@@ -713,23 +713,30 @@
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:PatternConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content-sub-start>\n  Focus node: _:nb93abfeee4084ad4b9798f27e4db6dc0b1\n  Result path: geo:asWKT\n  Value: \"xPOINT (153.084230 -27.322738)\"^^geo:wktLiteral\n  Message: The content of an RDF literal with an incoming geo:asWKT relation must conform to a well-formed WKT string, as defined by its official specification (Simple Features Access)."
+              "message": "Violation (sh:PatternConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content-sub-start>\n  Focus node: _:nf45f31e269ce4321b97730a8ca27db8cb1\n  Result path: geo:asWKT\n  Value: \"xPOINT (153.084230 -27.322738)\"^^geo:wktLiteral\n  Message: The content of an RDF literal with an incoming geo:asWKT relation must conform to a well-formed WKT string, as defined by its official specification (Simple Features Access)."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asWKT"
-                  ]
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
@@ -737,29 +744,22 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asWKT"
+                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n"
             }
           ]
         }
@@ -826,18 +826,25 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": [
-                    "<http://example.com/geometry/a>/geo:asWKT"
-                  ]
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
@@ -845,29 +852,22 @@
                     "<http://example.com/geometry/a>"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": [
+                    "<http://example.com/geometry/a>/geo:asWKT"
+                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": [
                     "<http://example.com/geometry/a>"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <http://example.com/geometry/a>/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <http://example.com/geometry/a>/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <http://example.com/geometry/a>\n"
             }
           ]
         }
@@ -912,7 +912,7 @@
             {
               "op": "shacl-report",
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
-              "graph": "@prefix geo: <http://www.opengis.net/ont/geosparql#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:focusNode <http://example.com/geometry/a> ;\n            sh:resultMessage \"The content of an RDF literal with an incoming geo:asWKT relation must conform to a well-formed WKT string, as defined by its official specification (Simple Features Access).\"@en ;\n            sh:resultPath geo:asWKT ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:PatternConstraintComponent ;\n            sh:sourceShape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content-sub-start> ;\n            sh:value \"{ \\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [149.06017784, -35.23612321] }\"^^geo:gmlLiteral ],\n        [ a sh:ValidationResult ;\n            sh:focusNode \"{ \\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [149.06017784, -35.23612321] }\"^^geo:gmlLiteral ;\n            sh:resultMessage \"The target of a geo:asWKT property should be an RDF literal with datatype geo:wktLiteral.\"@en ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:DatatypeConstraintComponent ;\n            sh:sourceShape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral> ;\n            sh:value \"{ \\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [149.06017784, -35.23612321] }\"^^geo:gmlLiteral ] .\n\n",
+              "graph": "@prefix geo: <http://www.opengis.net/ont/geosparql#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:focusNode \"{ \\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [149.06017784, -35.23612321] }\"^^geo:gmlLiteral ;\n            sh:resultMessage \"The target of a geo:asWKT property should be an RDF literal with datatype geo:wktLiteral.\"@en ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:DatatypeConstraintComponent ;\n            sh:sourceShape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral> ;\n            sh:value \"{ \\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [149.06017784, -35.23612321] }\"^^geo:gmlLiteral ],\n        [ a sh:ValidationResult ;\n            sh:focusNode <http://example.com/geometry/a> ;\n            sh:resultMessage \"The content of an RDF literal with an incoming geo:asWKT relation must conform to a well-formed WKT string, as defined by its official specification (Simple Features Access).\"@en ;\n            sh:resultPath geo:asWKT ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:PatternConstraintComponent ;\n            sh:sourceShape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content-sub-start> ;\n            sh:value \"{ \\\"type\\\": \\\"Point\\\", \\\"coordinates\\\": [149.06017784, -35.23612321] }\"^^geo:gmlLiteral ] .\n\n",
               "isError": false,
               "message": "Validation result for _sources/vocabulary/properties/serializations/rules.shacl: 2 violations"
             },
@@ -949,18 +949,25 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": [
-                    "<http://example.com/geometry/a>/geo:asWKT"
-                  ]
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
@@ -968,29 +975,22 @@
                     "<http://example.com/geometry/a>"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": [
+                    "<http://example.com/geometry/a>/geo:asWKT"
+                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": [
                     "<http://example.com/geometry/a>"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <http://example.com/geometry/a>/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <http://example.com/geometry/a>/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <http://example.com/geometry/a>\n"
             }
           ]
         }
@@ -1057,19 +1057,25 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": [
-                    "<http://example.com/geometry/a>/geo:asWKT",
-                    "<http://example.com/geometry/a>/geo:asWKT"
-                  ]
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
@@ -1077,29 +1083,23 @@
                     "<http://example.com/geometry/a>"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": [
+                    "<http://example.com/geometry/a>/geo:asWKT",
+                    "<http://example.com/geometry/a>/geo:asWKT"
+                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": [
                     "<http://example.com/geometry/a>"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <http://example.com/geometry/a>/geo:asWKT,<http://example.com/geometry/a>/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <http://example.com/geometry/a>\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <http://example.com/geometry/a>/geo:asWKT,<http://example.com/geometry/a>/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <http://example.com/geometry/a>\n"
             }
           ]
         }
@@ -1140,18 +1140,25 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asWKT"
-                  ]
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
@@ -1159,29 +1166,22 @@
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asWKT"
+                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: <file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x>/geo:hasGeometry\n"
             }
           ]
         }
@@ -1242,18 +1242,25 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": [
-                    "my:AExactGeom/geo:asWKT"
-                  ]
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
@@ -1261,29 +1268,22 @@
                     "my:AExactGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": [
+                    "my:AExactGeom/geo:asWKT"
+                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": [
                     "my:AExactGeom"
                   ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: my:AExactGeom/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: my:AExactGeom/geo:asWKT\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: my:AExactGeom\n"
             }
           ]
         }
@@ -1344,32 +1344,15 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
-                  "nodes": [
-                    "my:AExactGeom"
-                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
                   "nodes": [
                     "my:AExactGeom/geo:asGML"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
@@ -1377,15 +1360,32 @@
                     "my:AExactGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
+                  "nodes": [
+                    "my:AExactGeom"
+                  ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: my:AExactGeom/geo:asGML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: my:AExactGeom/geo:asGML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -1446,7 +1446,22 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
@@ -1454,21 +1469,12 @@
                     "my:AExactGeom/geo:asKML"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
                   "nodes": [
                     "my:AExactGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
@@ -1476,18 +1482,12 @@
                     "my:AExactGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: my:AExactGeom/geo:asKML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: my:AExactGeom/geo:asKML\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -1548,13 +1548,12 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
-                  "nodes": []
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                  "nodes": [
+                    "my:AExactGeom/geo:asGeoJSON"
+                  ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
@@ -1562,34 +1561,35 @@
                     "my:AExactGeom"
                   ]
                 },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                  "nodes": []
+                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
                   "nodes": [
                     "my:AExactGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
-                  "nodes": [
-                    "my:AExactGeom/geo:asGeoJSON"
-                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: my:AExactGeom/geo:asGeoJSON\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: my:AExactGeom/geo:asGeoJSON\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }
@@ -1650,18 +1650,29 @@
             {
               "shaclFile": "_sources/vocabulary/properties/serializations/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
                   "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
+                  "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
+                  "nodes": [
+                    "my:AExactGeom/geo:asDGGS"
+                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>": {
                   "nodes": [
                     "my:AExactGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>": {
@@ -1669,29 +1680,18 @@
                     "my:AExactGeom"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>": {
-                  "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>": {
-                  "nodes": []
-                },
                 "<file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>": {
-                  "nodes": [
-                    "my:AExactGeom/geo:asDGGS"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: my:AExactGeom/geo:asDGGS\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral>: my:AExactGeom/geo:asDGGS\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization>: my:AExactGeom\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content>: *none*\n"
             }
           ]
         }

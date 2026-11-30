@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.geof.topo.sf - GeoSPARQL Topological Query Functions: Simple Features
-Generated 2026-11-30T10:42:59.224321+00:00
+Generated 2026-11-30T10:48:23.536149+00:00
 === Files ===
 Using sfEquals.ttl from test resources
 === End Files ===
@@ -7,10 +7,10 @@ Using sfEquals.ttl from test resources
 === SHACL ===
 Validation result for _sources/geof/topo/sf/rules.shacl: no results
 Focus nodes for _sources/geof/topo/sf/rules.shacl:
- - Shape geov:shsfCrosses: ex:MyPlace
  - Shape geov:shsfDisjoint: ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace
 
 === End SHACL ===
 

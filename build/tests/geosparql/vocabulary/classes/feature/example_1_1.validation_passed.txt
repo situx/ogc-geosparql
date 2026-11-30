@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.vocabulary.classes.feature - GeoSPARQL Feature
-Generated 2026-11-30T10:42:59.556713+00:00
+Generated 2026-11-30T10:48:23.855846+00:00
 === Files ===
 Using examples/example.ttl from examples
 Output Turtle example_1_1.ttl kept as provided

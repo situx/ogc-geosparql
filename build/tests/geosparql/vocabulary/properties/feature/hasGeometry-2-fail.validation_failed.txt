@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.vocabulary.properties.feature - GeoSPARQL Feature Properties
-Generated 2026-11-30T10:42:59.791038+00:00
+Generated 2026-11-30T10:48:24.071511+00:00
 === General ===
 
 ** Validation error **

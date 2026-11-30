@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.geosparql.vocabulary.properties.topology.sf - GeoSPARQL Topology: Simple Feature Properties",
   "bblockName": "GeoSPARQL Topology: Simple Feature Properties",
   "bblockId": "ogc.geosparql.vocabulary.properties.topology.sf",
-  "generated": "2026-11-30T10:43:01.395827+00:00",
+  "generated": "2026-11-30T10:48:25.593804+00:00",
   "result": false,
   "items": [
     {
@@ -42,55 +42,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -144,55 +144,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -235,55 +235,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -337,55 +337,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -441,11 +441,6 @@
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace"
-                  ]
-                },
                 "geov:shsfIntersects": {
                   "nodes": [
                     "ex:MyPlace"
@@ -461,6 +456,11 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shsfContains": {
                   "nodes": [
                     "ex:MyPlace"
@@ -468,7 +468,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace\n"
             }
           ]
         }
@@ -511,55 +511,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -602,55 +602,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -693,55 +693,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -817,11 +817,6 @@
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace"
-                  ]
-                },
                 "geov:shsfIntersects": {
                   "nodes": [
                     "ex:MyPlace"
@@ -837,6 +832,11 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shsfContains": {
                   "nodes": [
                     "ex:MyPlace"
@@ -844,7 +844,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace\n"
             }
           ]
         }
@@ -951,55 +951,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -1106,55 +1106,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -1261,55 +1261,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -1416,55 +1416,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -1571,55 +1571,55 @@
               "focusNodes": {
                 "geov:shsfWithin": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfTouches": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfEquals": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shsfOverlaps": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfIntersects": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfCrosses": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shsfOverlaps": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shsfContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:\n - Shape geov:shsfWithin: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfTouches: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfEquals: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfIntersects: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfCrosses: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfOverlaps: ex:MyPlace,ex:MyPlace2\n - Shape geov:shsfContains: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }

@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.vocabulary.properties.topology.sf - GeoSPARQL Topology: Simple Feature Properties
-Generated 2026-11-30T10:43:01.301031+00:00
+Generated 2026-11-30T10:48:25.510990+00:00
 === Files ===
 Using examples/sfEquals.ttl from examples
 Output Turtle example_1_1.ttl kept as provided
@@ -15,10 +15,10 @@ Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
  - Shape geov:shsfWithin: ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace
  - Shape geov:shsfEquals: ex:MyPlace
- - Shape geov:shsfOverlaps: ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace
  - Shape geov:shsfCrosses: ex:MyPlace
  - Shape geov:shsfDisjoint: ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace
  - Shape geov:shsfContains: ex:MyPlace
 
 === End SHACL ===

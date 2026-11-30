@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.vocabulary.properties.topology.egenhofer - GeoSPARQL Topology: Egenhofer Properties
-Generated 2026-11-30T10:43:00.845858+00:00
+Generated 2026-11-30T10:48:25.098817+00:00
 === Files ===
 Using examples/ehContains.geojson from examples
 JSON-LD context is present - uplifting

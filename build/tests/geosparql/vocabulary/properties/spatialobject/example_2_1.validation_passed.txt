@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.vocabulary.properties.spatialobject - GeoSPARQL SpatialObject Properties
-Generated 2026-11-30T10:43:00.570705+00:00
+Generated 2026-11-30T10:48:24.792388+00:00
 === Files ===
 Using examples/hasLength.ttl from examples
 Output Turtle example_2_1.ttl kept as provided

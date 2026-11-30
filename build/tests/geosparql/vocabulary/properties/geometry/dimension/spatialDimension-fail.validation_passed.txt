@@ -1,5 +1,5 @@
 Validation report for ogc.geosparql.vocabulary.properties.geometry.dimension - GeoSPARQL Geometry Dimension Properties
-Generated 2026-11-30T10:43:00.226951+00:00
+Generated 2026-11-30T10:48:24.469670+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -14,14 +14,14 @@ Validation result for _sources/vocabulary/properties/geometry/dimension/rules.sh
 ** Validation error **
 Violation (sh:MaxCountConstraintComponent):
   Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one-sub>
-  Focus node: _:nbba2252ebeae429c81a13caee13a3fcbb1
+  Focus node: _:ne263c80a29b04ec1a9a1da0c055a0468b1
   Result path: geo:spatialDimension
   Message: A geo:Geometry node should have maximum of one outgoing geo:spatialDimension property.
 Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:
- - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry
- - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*
- - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*
  - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*
+ - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*
+ - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*
+ - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry
 
 === End SHACL ===
 
