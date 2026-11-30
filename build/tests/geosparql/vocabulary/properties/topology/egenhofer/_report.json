@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.geosparql.vocabulary.properties.topology.egenhofer - GeoSPARQL Topology: Egenhofer Properties",
   "bblockName": "GeoSPARQL Topology: Egenhofer Properties",
   "bblockId": "ogc.geosparql.vocabulary.properties.topology.egenhofer",
-  "generated": "2026-11-30T10:18:03.976898+00:00",
+  "generated": "2026-11-30T10:43:00.899611+00:00",
   "result": false,
   "items": [
     {
@@ -10,7 +10,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehContains.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehContains.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehContains.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -40,25 +40,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -70,13 +52,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -84,7 +84,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -95,7 +95,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehCovers.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehCovers.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehCovers.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -125,25 +125,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -155,13 +137,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -169,7 +169,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -180,7 +180,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": true,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehDisjoint-fail.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehDisjoint-fail.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehDisjoint-fail.ttl",
         "language": "ttl"
       },
       "result": false,
@@ -221,25 +221,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -251,13 +233,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -265,7 +265,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -276,7 +276,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehDisjoint.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehDisjoint.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehDisjoint.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -306,25 +306,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -336,13 +318,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -350,7 +350,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -361,7 +361,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": true,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehEquals-fail.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehEquals-fail.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehEquals-fail.ttl",
         "language": "ttl"
       },
       "result": false,
@@ -402,25 +402,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -432,13 +414,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -446,7 +446,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -457,7 +457,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehEquals.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehEquals.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehEquals.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -487,22 +487,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace"
                   ]
@@ -512,19 +497,34 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace\n"
             }
           ]
         }
@@ -535,7 +535,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehInside.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehInside.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehInside.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -565,51 +565,51 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
+                "geov:shehInside": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shehContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shehDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shehEquals": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehContains: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehOverlap: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehCovers: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehMeet: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehEquals: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -620,7 +620,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehMeet.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehMeet.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehMeet.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -650,25 +650,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -680,13 +662,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -694,7 +694,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -705,7 +705,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/topology/egenhofer/tests/ehOverlap.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehOverlap.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/topology/egenhofer/tests/ehOverlap.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -735,25 +735,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -765,13 +747,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -779,7 +779,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -790,7 +790,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_1_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_1_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_1_1.ttl",
         "exampleIndex": 1,
         "snippetIndex": 1,
         "language": "text/turtle"
@@ -840,22 +840,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace"
                   ]
@@ -865,19 +850,34 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace\n"
             }
           ]
         }
@@ -888,7 +888,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_1_2.geojson",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_1_2.geojson",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_1_2.geojson",
         "exampleIndex": 1,
         "snippetIndex": 2,
         "language": "application/geo+json"
@@ -932,7 +932,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_2_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_2_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_2_1.ttl",
         "exampleIndex": 2,
         "snippetIndex": 1,
         "language": "text/turtle"
@@ -982,25 +982,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1012,13 +994,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1026,7 +1026,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -1037,7 +1037,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_2_2.geojson",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_2_2.geojson",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_2_2.geojson",
         "exampleIndex": 2,
         "snippetIndex": 2,
         "language": "application/geo+json"
@@ -1081,7 +1081,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_3_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_3_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_3_1.ttl",
         "exampleIndex": 3,
         "snippetIndex": 1,
         "language": "text/turtle"
@@ -1131,25 +1131,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1161,13 +1143,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1175,7 +1175,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -1186,7 +1186,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_3_2.geojson",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_3_2.geojson",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_3_2.geojson",
         "exampleIndex": 3,
         "snippetIndex": 2,
         "language": "application/geo+json"
@@ -1230,7 +1230,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_4_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_4_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_4_1.ttl",
         "exampleIndex": 4,
         "snippetIndex": 1,
         "language": "text/turtle"
@@ -1280,25 +1280,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1310,13 +1292,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1324,7 +1324,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -1335,7 +1335,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_4_2.geojson",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_4_2.geojson",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_4_2.geojson",
         "exampleIndex": 4,
         "snippetIndex": 2,
         "language": "application/geo+json"
@@ -1379,7 +1379,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_5_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_5_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_5_1.ttl",
         "exampleIndex": 5,
         "snippetIndex": 1,
         "language": "text/turtle"
@@ -1429,51 +1429,51 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
+                "geov:shehInside": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shehContains": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
                 "geov:shehDisjoint": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
                   "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
+                  ]
+                },
+                "geov:shehEquals": {
+                  "nodes": [
+                    "ex:MyPlace",
+                    "ex:MyPlace2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehContains: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehOverlap: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehCovers: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehDisjoint: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehMeet: ex:MyPlace,ex:MyPlace2\n - Shape geov:shehEquals: ex:MyPlace,ex:MyPlace2\n"
             }
           ]
         }
@@ -1484,7 +1484,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_5_2.geojson",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_5_2.geojson",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_5_2.geojson",
         "exampleIndex": 5,
         "snippetIndex": 2,
         "language": "application/geo+json"
@@ -1528,7 +1528,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_6_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_6_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_6_1.ttl",
         "exampleIndex": 6,
         "snippetIndex": 1,
         "language": "text/turtle"
@@ -1578,25 +1578,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1608,13 +1590,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1622,7 +1622,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -1633,7 +1633,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_6_2.geojson",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_6_2.geojson",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_6_2.geojson",
         "exampleIndex": 6,
         "snippetIndex": 2,
         "language": "application/geo+json"
@@ -1677,7 +1677,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_7_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_7_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_7_1.ttl",
         "exampleIndex": 7,
         "snippetIndex": 1,
         "language": "text/turtle"
@@ -1727,25 +1727,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/topology/egenhofer/rules.shacl",
               "focusNodes": {
-                "geov:shehOverlap": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehMeet": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehCovers": {
-                  "nodes": [
-                    "ex:MyPlace2",
-                    "ex:MyPlace"
-                  ]
-                },
-                "geov:shehEquals": {
+                "geov:shehInside": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1757,13 +1739,31 @@
                     "ex:MyPlace"
                   ]
                 },
+                "geov:shehOverlap": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehCovers": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
                 "geov:shehDisjoint": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
                   ]
                 },
-                "geov:shehInside": {
+                "geov:shehMeet": {
+                  "nodes": [
+                    "ex:MyPlace2",
+                    "ex:MyPlace"
+                  ]
+                },
+                "geov:shehEquals": {
                   "nodes": [
                     "ex:MyPlace2",
                     "ex:MyPlace"
@@ -1771,7 +1771,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:\n - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace\n - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace\n"
             }
           ]
         }
@@ -1782,7 +1782,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_7_2.geojson",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_7_2.geojson",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/topology/egenhofer/example_7_2.geojson",
         "exampleIndex": 7,
         "snippetIndex": 2,
         "language": "application/geo+json"

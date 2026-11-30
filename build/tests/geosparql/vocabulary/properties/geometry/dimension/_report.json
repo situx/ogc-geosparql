@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.geosparql.vocabulary.properties.geometry.dimension - GeoSPARQL Geometry Dimension Properties",
   "bblockName": "GeoSPARQL Geometry Dimension Properties",
   "bblockId": "ogc.geosparql.vocabulary.properties.geometry.dimension",
-  "generated": "2026-11-30T10:18:03.204334+00:00",
+  "generated": "2026-11-30T10:43:00.262902+00:00",
   "result": true,
   "items": [
     {
@@ -10,7 +10,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": true,
         "filename": "_sources/vocabulary/properties/geometry/dimension/tests/coordinateDimension-fail.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/coordinateDimension-fail.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/coordinateDimension-fail.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -51,7 +51,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "nbcedc725575b47c5af67296a5edd2ef1b1",
+              "focusNode": "n833bbdbc3683427c8872f30d021cc561b1",
               "resultPath": "geo:coordinateDimension",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one-sub",
@@ -61,28 +61,28 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one-sub>\n  Focus node: _:nbcedc725575b47c5af67296a5edd2ef1b1\n  Result path: geo:coordinateDimension\n  Message: A geo:Geometry node should have maximum of one outgoing geo:coordinateDimension property."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one-sub>\n  Focus node: _:n833bbdbc3683427c8872f30d021cc561b1\n  Result path: geo:coordinateDimension\n  Message: A geo:Geometry node should have maximum of one outgoing geo:coordinateDimension property."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-y>/geo:hasGeometry"
-                  ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
                   "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-y>/geo:hasGeometry"
+                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-y>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-y>/geo:hasGeometry\n"
             }
           ]
         }
@@ -93,7 +93,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/geometry/dimension/tests/coordinateDimension.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/coordinateDimension.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/coordinateDimension.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -123,23 +123,23 @@
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
-                  ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
                   "nodes": []
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
+                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n"
             }
           ]
         }
@@ -150,7 +150,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": true,
         "filename": "_sources/vocabulary/properties/geometry/dimension/tests/dimension-fail.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/dimension-fail.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/dimension-fail.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -191,7 +191,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n7d597a8084fd47fc9e6f5f9cc38e91b5b1",
+              "focusNode": "n5cd882ff874d4d1bb1eddfbefd67d5a7b1",
               "resultPath": "geo:dimension",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one-sub",
@@ -201,30 +201,30 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one-sub>\n  Focus node: _:n7d597a8084fd47fc9e6f5f9cc38e91b5b1\n  Result path: geo:dimension\n  Message: A geo:Geometry node should have maximum of one outgoing geo:dimension property."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one-sub>\n  Focus node: _:n5cd882ff874d4d1bb1eddfbefd67d5a7b1\n  Result path: geo:dimension\n  Message: A geo:Geometry node should have maximum of one outgoing geo:dimension property."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
-                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
+                  ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*\n"
             }
           ]
         }
@@ -235,7 +235,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/geometry/dimension/tests/dimension.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/dimension.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/dimension.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -265,25 +265,25 @@
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
-                  ]
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>": {
                   "nodes": [
                     "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
+                  ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: *none*\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*\n"
             }
           ]
         }
@@ -294,7 +294,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": true,
         "filename": "_sources/vocabulary/properties/geometry/dimension/tests/spatialDimension-fail.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/spatialDimension-fail.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/spatialDimension-fail.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -335,7 +335,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n6343f1b414a747b1becc777b91c8214fb1",
+              "focusNode": "nbba2252ebeae429c81a13caee13a3fcbb1",
               "resultPath": "geo:spatialDimension",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MaxCountConstraintComponent",
               "sourceShape": "file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one-sub",
@@ -345,28 +345,28 @@
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one-sub>\n  Focus node: _:n6343f1b414a747b1becc777b91c8214fb1\n  Result path: geo:spatialDimension\n  Message: A geo:Geometry node should have maximum of one outgoing geo:spatialDimension property."
+              "message": "Violation (sh:MaxCountConstraintComponent):\n  Source shape: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one-sub>\n  Focus node: _:nbba2252ebeae429c81a13caee13a3fcbb1\n  Result path: geo:spatialDimension\n  Message: A geo:Geometry node should have maximum of one outgoing geo:spatialDimension property."
             },
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
+                  ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*\n"
             }
           ]
         }
@@ -377,7 +377,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/properties/geometry/dimension/tests/spatialDimension.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/spatialDimension.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/properties/geometry/dimension/tests/spatialDimension.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -407,23 +407,23 @@
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
+                  "nodes": [
+                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
+                  ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>": {
                   "nodes": []
                 },
                 "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
                   "nodes": []
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
                   "nodes": []
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
-                  "nodes": [
-                    "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x>/geo:hasGeometry\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: *none*\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: *none*\n"
             }
           ]
         }
@@ -434,7 +434,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/properties/geometry/dimension/example_1_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/geometry/dimension/example_1_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/properties/geometry/dimension/example_1_1.ttl",
         "exampleIndex": 1,
         "snippetIndex": 1,
         "language": "text/turtle"
@@ -484,12 +484,7 @@
             {
               "shaclFile": "_sources/vocabulary/properties/geometry/dimension/rules.shacl",
               "focusNodes": {
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
-                  "nodes": [
-                    "ex:dimension_example"
-                  ]
-                },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
                   "nodes": [
                     "ex:dimension_example"
                   ]
@@ -499,14 +494,19 @@
                     "ex:dimension_example"
                   ]
                 },
-                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>": {
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>": {
+                  "nodes": [
+                    "ex:dimension_example"
+                  ]
+                },
+                "<file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>": {
                   "nodes": [
                     "ex:dimension_example"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: ex:dimension_example\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: ex:dimension_example\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: ex:dimension_example\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: ex:dimension_example\n"
+              "message": "Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one>: ex:dimension_example\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension>: ex:dimension_example\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one>: ex:dimension_example\n - Shape <file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one>: ex:dimension_example\n"
             }
           ]
         }

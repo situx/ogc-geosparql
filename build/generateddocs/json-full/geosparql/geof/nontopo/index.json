@@ -26,9 +26,9 @@
   "superBBlock": true,
   "group": "GeoSPARQL Non SF Functions",
   "shaclShapes": {},
-  "sourceFiles": "https://opengeospatial.github.io/ogc-geosparql/_sources/geof/nontopo/",
+  "sourceFiles": "https://situx.github.io/ogc-geosparql/_sources/geof/nontopo/",
   "validationPassed": true,
   "annotatedSchema": null,
-  "gitRepository": "https://github.com/opengeospatial/ogc-geosparql",
+  "gitRepository": "https://github.com/situx/ogc-geosparql",
   "gitPath": "_sources/geof/nontopo"
 }

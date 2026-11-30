@@ -62,6 +62,6 @@ WHERE {
 
 The source code for this Building Block can be found in the following repository:
 
-* URL: [https://github.com/opengeospatial/ogc-geosparql](https://github.com/opengeospatial/ogc-geosparql)
+* URL: [https://github.com/situx/ogc-geosparql](https://github.com/situx/ogc-geosparql)
 * Path: `_sources/geof/nontopo/is3D`
 

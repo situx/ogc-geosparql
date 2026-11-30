@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.geosparql.vocabulary.classes.geometrycollection - GeoSPARQL GeometryCollection",
   "bblockName": "GeoSPARQL GeometryCollection",
   "bblockId": "ogc.geosparql.vocabulary.classes.geometrycollection",
-  "generated": "2026-11-30T10:18:02.589797+00:00",
+  "generated": "2026-11-30T10:42:59.754621+00:00",
   "result": false,
   "items": [
     {
@@ -10,7 +10,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": true,
         "filename": "_sources/vocabulary/classes/geometrycollection/tests/member-1-fail.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/classes/geometrycollection/tests/member-1-fail.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/classes/geometrycollection/tests/member-1-fail.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -84,7 +84,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": true,
         "filename": "_sources/vocabulary/classes/geometrycollection/tests/member-2-fail.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/classes/geometrycollection/tests/member-2-fail.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/classes/geometrycollection/tests/member-2-fail.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -158,7 +158,7 @@
         "type": "TEST_RESOURCE",
         "requireFail": false,
         "filename": "_sources/vocabulary/classes/geometrycollection/tests/member.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/_sources/vocabulary/classes/geometrycollection/tests/member.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/_sources/vocabulary/classes/geometrycollection/tests/member.ttl",
         "language": "ttl"
       },
       "result": true,
@@ -206,7 +206,7 @@
         "type": "EXAMPLE",
         "requireFail": false,
         "filename": "build/tests/geosparql/vocabulary/classes/geometrycollection/example_1_1.ttl",
-        "url": "https://opengeospatial.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/classes/geometrycollection/example_1_1.ttl",
+        "url": "https://situx.github.io/ogc-geosparql/build/tests/geosparql/vocabulary/classes/geometrycollection/example_1_1.ttl",
         "exampleIndex": 1,
         "snippetIndex": 1,
         "language": "text/turtle"

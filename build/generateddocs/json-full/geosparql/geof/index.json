@@ -26,10 +26,10 @@
   "superBBlock": true,
   "group": "GeoSPARQL Functions",
   "shaclShapes": {},
-  "ontology": "https://opengeospatial.github.io/ogc-geosparql/build/annotated/geosparql/geof/ontology.ttl",
-  "sourceFiles": "https://opengeospatial.github.io/ogc-geosparql/_sources/geof/",
+  "ontology": "https://situx.github.io/ogc-geosparql/build/annotated/geosparql/geof/ontology.ttl",
+  "sourceFiles": "https://situx.github.io/ogc-geosparql/_sources/geof/",
   "validationPassed": true,
   "annotatedSchema": null,
-  "gitRepository": "https://github.com/opengeospatial/ogc-geosparql",
+  "gitRepository": "https://github.com/situx/ogc-geosparql",
   "gitPath": "_sources/geof"
 }

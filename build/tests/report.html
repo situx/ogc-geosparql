@@ -72,7 +72,7 @@
     <body>
         <div class="container">
             <h1 class="title">Building blocks validation report</h1>
-            <small class="datetime">Generated at 2026-11-30T10:18:04.629412+00:00</small>
+            <small class="datetime">Generated at 2026-11-30T10:43:01.443093+00:00</small>
                 <p class="summary fw-semibold text-danger">
                     Number of passing building blocks: 11 / 19 (57.89%)
                 </p>
@@ -335,9 +335,9 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/geof/topo/sf/rules.shacl:
  - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -376,9 +376,9 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/geof/topo/sf/rules.shacl:
  - Shape geov:shsfCrosses: ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace
  - Shape geov:shsfEquals: ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -455,9 +455,9 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/geof/topo/sf/rules.shacl:
  - Shape geov:shsfCrosses: ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace
  - Shape geov:shsfEquals: ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -504,9 +504,9 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/geof/topo/sf/rules.shacl:
  - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -553,9 +553,9 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/geof/topo/sf/rules.shacl:
  - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -1110,34 +1110,34 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/rules.shacl:
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S13-many-spatialDimension-one&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:BPointGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S11-many-isEmpty-one&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:BPointGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S1-hasGeometry-hasSerialization&gt;: ex:DExactGeom,ex:BPointGeom,ex:EExactGeom,ex:CPointGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-a-Geometry&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:BPointGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S7-asKML-kmlLiteral&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S4-asWKT-wktLiteral&gt;: ex:CExactGeom/geo:asWKT,ex:DPointGeom/geo:asWKT,ex:DExactGeom/geo:asWKT,ex:CPointGeom/geo:asWKT,ex:EExactGeom/geo:asWKT,ex:FExactGeom/geo:asWKT,ex:BExactGeom/geo:asWKT,ex:BPointGeom/geo:asWKT,ex:APointGeom/geo:asWKT,ex:AExactGeom/geo:hasSerialization
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-d-defaultGeometry-hasGeometry&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S19-kml-content&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S10-many-dimension-one&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S24-SpatialObjectCollection-member-spatialObject&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S3-hasSerialization-literal&gt;: ex:APointGeom/geo:asGML,ex:CExactGeom/geo:asGML,ex:BExactGeom/geo:asGML,ex:APointGeom/geo:asWKT,ex:DPointGeom/geo:asWKT,ex:BExactGeom/geo:asWKT,ex:DExactGeom/geo:asWKT,ex:AExactGeom/geo:asGML,ex:EExactGeom/geo:asGML,ex:FExactGeom/geo:asGML,ex:AExactGeom/geo:hasSerialization,ex:FExactGeom/geo:asWKT,ex:DPointGeom/geo:asGML,ex:DExactGeom/geo:asGML,ex:CPointGeom/geo:asWKT,ex:BPointGeom/geo:asWKT,ex:CPointGeom/geo:asGML,ex:CExactGeom/geo:asWKT,ex:BPointGeom/geo:asGML,ex:EExactGeom/geo:asWKT
  - Shape &lt;http://www.opengis.net/def/geosparql/validator/S22-FeatureCollectionClass-member-feature&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S17-gml-content&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:BPointGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S8a-asGeocode-geocodeLiteral&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S09-many-coordinateDimension-one&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:BPointGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S12-many-isSimple-one&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:BPointGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S16-wkt-content&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:BPointGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-c-hasDefaultGeometry-hasGeometry&gt;: ex:BExactGeom,ex:DExactGeom,ex:EExactGeom,ex:AExactGeom,ex:CExactGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S15-many-hasSpatialAccuracy-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S5-asGML-gmlLiteral&gt;: ex:DPointGeom/geo:asGML,ex:CExactGeom/geo:asGML,ex:AExactGeom/geo:asGML,ex:BPointGeom/geo:asGML,ex:CPointGeom/geo:asGML,ex:FExactGeom/geo:asGML,ex:DExactGeom/geo:asGML,ex:APointGeom/geo:asGML,ex:EExactGeom/geo:asGML,ex:BExactGeom/geo:asGML
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S21-dimension-coordinateDimension&gt;: ex:DExactGeom,ex:CExactGeom,ex:AExactGeom,ex:DPointGeom,ex:BExactGeom,ex:EExactGeom,ex:CPointGeom,ex:APointGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-b-hasGeometry-hasGeometry&gt;: ex:BExactGeom,ex:DExactGeom,ex:EExactGeom,ex:AExactGeom,ex:CExactGeom,ex:FExactGeom
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S23-GeometryCollectionClass-member-geometry&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S3-hasSerialization-literal&gt;: ex:CExactGeom/geo:asWKT,ex:BPointGeom/geo:asGML,ex:DExactGeom/geo:asWKT,ex:CPointGeom/geo:asGML,ex:FExactGeom/geo:asWKT,ex:BExactGeom/geo:asWKT,ex:APointGeom/geo:asWKT,ex:AExactGeom/geo:hasSerialization,ex:DPointGeom/geo:asGML,ex:CExactGeom/geo:asGML,ex:AExactGeom/geo:asGML,ex:DPointGeom/geo:asWKT,ex:CPointGeom/geo:asWKT,ex:EExactGeom/geo:asWKT,ex:FExactGeom/geo:asGML,ex:DExactGeom/geo:asGML,ex:BPointGeom/geo:asWKT,ex:APointGeom/geo:asGML,ex:EExactGeom/geo:asGML,ex:BExactGeom/geo:asGML
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S18-geojson-content&gt;: *none*
  - Shape &lt;http://www.opengis.net/def/geosparql/validator/S20-dggs-content&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-b-hasGeometry-hasGeometry&gt;: ex:FExactGeom,ex:DExactGeom,ex:AExactGeom,ex:CExactGeom,ex:EExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S24-SpatialObjectCollection-member-spatialObject&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S18-geojson-content&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S09-many-coordinateDimension-one&gt;: ex:FExactGeom,ex:DPointGeom,ex:BPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S10-many-dimension-one&gt;: ex:FExactGeom,ex:DPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-d-defaultGeometry-hasGeometry&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S4-asWKT-wktLiteral&gt;: ex:AExactGeom/geo:hasSerialization,ex:FExactGeom/geo:asWKT,ex:CPointGeom/geo:asWKT,ex:BPointGeom/geo:asWKT,ex:APointGeom/geo:asWKT,ex:DPointGeom/geo:asWKT,ex:BExactGeom/geo:asWKT,ex:CExactGeom/geo:asWKT,ex:DExactGeom/geo:asWKT,ex:EExactGeom/geo:asWKT
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S16-wkt-content&gt;: ex:FExactGeom,ex:DPointGeom,ex:BPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S11-many-isEmpty-one&gt;: ex:FExactGeom,ex:DPointGeom,ex:BPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S5-asGML-gmlLiteral&gt;: ex:FExactGeom/geo:asGML,ex:APointGeom/geo:asGML,ex:DPointGeom/geo:asGML,ex:CExactGeom/geo:asGML,ex:DExactGeom/geo:asGML,ex:CPointGeom/geo:asGML,ex:BExactGeom/geo:asGML,ex:EExactGeom/geo:asGML,ex:BPointGeom/geo:asGML,ex:AExactGeom/geo:asGML
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-a-Geometry&gt;: ex:FExactGeom,ex:DPointGeom,ex:BPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S12-many-isSimple-one&gt;: ex:FExactGeom,ex:DPointGeom,ex:BPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S19-kml-content&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S14-many-hasSpatialResolution-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S23-GeometryCollectionClass-member-geometry&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S21-dimension-coordinateDimension&gt;: ex:FExactGeom,ex:DPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S1-hasGeometry-hasSerialization&gt;: ex:FExactGeom,ex:BPointGeom,ex:CExactGeom,ex:CPointGeom,ex:BExactGeom,ex:DPointGeom,ex:DExactGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S13-many-spatialDimension-one&gt;: ex:FExactGeom,ex:DPointGeom,ex:BPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-c-hasDefaultGeometry-hasGeometry&gt;: ex:FExactGeom,ex:DExactGeom,ex:AExactGeom,ex:CExactGeom,ex:EExactGeom,ex:BExactGeom
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S8-asDGGS-dggsLiteral&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S8a-asGeocode-geocodeLiteral&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S17-gml-content&gt;: ex:FExactGeom,ex:DPointGeom,ex:BPointGeom,ex:DExactGeom,ex:CExactGeom,ex:CPointGeom,ex:EExactGeom,ex:APointGeom,ex:AExactGeom,ex:BExactGeom
 </div>
                                                     </div>
                                                 </div>
@@ -1231,34 +1231,34 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/rules.shacl:
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S13-many-spatialDimension-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S6-asGeoJSON-geoJSONLiteral&gt;: :australia/geo:hasGeometry/geo:asGeoJSON,:shorncliffe-point-2/geo:hasGeometry/geo:asGeoJSON,:sandgate-golf-club/geo:hasCentroid/geo:asGeoJSON,:shorncliffe/geo:hasBoundingBox/geo:asGeoJSON,:curlew-park/geo:hasGeometry/geo:asGeoJSON,:camerons-corner/geo:hasGeometry/geo:asGeoJSON,:sandgate-golf-club/geo:hasBoundingBox/geo:asGeoJSON,:queensland/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe-point-3/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe-point-1/geo:hasBoundingBox/geo:asGeoJSON,:curlew-park/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe/geo:hasCentroid/geo:asGeoJSON,:curlew-park/geo:hasCentroid/geo:asGeoJSON,:wyvenhoe/geo:hasGeometry/geo:asGeoJSON,dataset:/dcterms:spatial/geo:hasBoundingBox/geo:asGeoJSON,:australia/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe/geo:hasGeometry/geo:asGeoJSON,:queensland/geo:hasGeometry/geo:asGeoJSON,:sandgate-golf-club/geo:hasGeometry/geo:asGeoJSON,:australia/geo:hasCentroid/geo:asGeoJSON,:shorncliffe-point-1/geo:hasGeometry/geo:asGeoJSON,:queensland/geo:hasCentroid/geo:asGeoJSON
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S11-many-isEmpty-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S1-hasGeometry-hasSerialization&gt;: points:/geo:hasBoundingBox,:shorncliffe-point-1/geo:hasGeometry,:australia/geo:hasBoundingBox,:shorncliffe/geo:hasGeometry,:australia/geo:hasCentroid,polys:/geo:hasBoundingBox,:sandgate-golf-club/geo:hasBoundingBox,:queensland/geo:hasBoundingBox,:shorncliffe-point-2/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:sandgate-golf-club/geo:hasCentroid,:queensland/geo:hasCentroid,:queensland/geo:hasGeometry,:curlew-park/geo:hasCentroid,:shorncliffe/geo:hasCentroid,:australia/geo:hasGeometry,:shorncliffe-point-3/geo:hasBoundingBox,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasBoundingBox,:shorncliffe/geo:hasBoundingBox,:curlew-park/geo:hasBoundingBox,dataset:/dcterms:spatial/geo:hasBoundingBox,:camerons-corner/geo:hasGeometry,:sandgate-golf-club/geo:hasGeometry,:shorncliffe-point-2/geo:hasCentroid
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-a-Geometry&gt;: :queensland/geo:hasGeometry,points:/geo:hasBoundingBox,:shorncliffe/geo:hasCentroid,:australia/geo:hasGeometry,:shorncliffe-point-3/geo:hasBoundingBox,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasBoundingBox,:shorncliffe-point-1/geo:hasGeometry,:shorncliffe/geo:hasBoundingBox,:curlew-park/geo:hasBoundingBox,:australia/geo:hasBoundingBox,:sandgate-golf-club/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:australia/geo:hasCentroid,dataset:/dcterms:spatial/geo:hasBoundingBox,polys:/geo:hasBoundingBox,:sandgate-golf-club/geo:hasBoundingBox,:queensland/geo:hasBoundingBox,:camerons-corner/geo:hasGeometry,:shorncliffe-point-2/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:sandgate-golf-club/geo:hasCentroid,:queensland/geo:hasCentroid,:shorncliffe-point-2/geo:hasCentroid,:curlew-park/geo:hasCentroid
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S7-asKML-kmlLiteral&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S4-asWKT-wktLiteral&gt;: :queensland/geo:hasGeometry/geo:asWKT,:queensland/geo:hasBoundingBox/geo:asWKT,:curlew-park/geo:hasCentroid/geo:asWKT,:shorncliffe-point-3/geo:hasBoundingBox/geo:asWKT,:shorncliffe-point-1/geo:hasGeometry/geo:asWKT,:shorncliffe/geo:hasGeometry/geo:asWKT,:sandgate-golf-club/geo:hasBoundingBox/geo:asWKT,:curlew-park/geo:hasGeometry/geo:asWKT,:curlew-park/geo:hasBoundingBox/geo:asWKT,:australia/geo:hasGeometry/geo:asWKT,:australia/geo:hasBoundingBox/geo:asWKT,:shorncliffe/geo:hasCentroid/geo:asWKT,:wyvenhoe/geo:hasGeometry/geo:asWKT,:sandgate-golf-club/geo:hasCentroid/geo:asWKT,:shorncliffe-point-2/geo:hasGeometry/geo:asWKT,:shorncliffe-point-1/geo:hasBoundingBox/geo:asWKT,:queensland/geo:hasCentroid/geo:asWKT,:sandgate-golf-club/geo:hasGeometry/geo:asWKT,:camerons-corner/geo:hasGeometry/geo:asWKT,:australia/geo:hasCentroid/geo:asWKT,points:/geo:hasBoundingBox/geo:asWKT,dataset:/dcterms:spatial/geo:hasBoundingBox/geo:asWKT,:shorncliffe/geo:hasBoundingBox/geo:asWKT
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-d-defaultGeometry-hasGeometry&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S19-kml-content&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S10-many-dimension-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S24-SpatialObjectCollection-member-spatialObject&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S3-hasSerialization-literal&gt;: :queensland/geo:hasCentroid/geo:asGeoJSON,:shorncliffe-point-2/geo:hasGeometry/geo:asWKT,:curlew-park/geo:hasGeometry/geo:asWKT,:queensland/geo:hasCentroid/geo:asWKT,dataset:/dcterms:spatial/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe/geo:hasGeometry/geo:asWKT,:shorncliffe-point-1/geo:hasBoundingBox/geo:asWKT,:sandgate-golf-club/geo:hasGeometry/geo:asWKT,:queensland/geo:hasGeometry/geo:asGeoJSON,:queensland/geo:hasBoundingBox/geo:asGeoJSON,:australia/geo:hasGeometry/geo:asGeoJSON,:shorncliffe-point-2/geo:hasGeometry/geo:asGeoJSON,:australia/geo:hasGeometry/geo:asWKT,dataset:/dcterms:spatial/geo:hasBoundingBox/geo:asWKT,:sandgate-golf-club/geo:hasBoundingBox/geo:asWKT,:shorncliffe/geo:hasGeometry/geo:asGeoJSON,:wyvenhoe/geo:hasGeometry/geo:asWKT,:sandgate-golf-club/geo:hasBoundingBox/geo:asGeoJSON,:queensland/geo:hasBoundingBox/geo:asWKT,:shorncliffe-point-1/geo:hasGeometry/geo:asWKT,:australia/geo:hasBoundingBox/geo:asGeoJSON,:sandgate-golf-club/geo:hasGeometry/geo:asGeoJSON,:shorncliffe/geo:hasCentroid/geo:asGeoJSON,:shorncliffe/geo:hasBoundingBox/geo:asWKT,:curlew-park/geo:hasGeometry/geo:asGeoJSON,:curlew-park/geo:hasCentroid/geo:asWKT,:shorncliffe/geo:hasCentroid/geo:asWKT,:curlew-park/geo:hasBoundingBox/geo:asWKT,:camerons-corner/geo:hasGeometry/geo:asGeoJSON,:curlew-park/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe/geo:hasBoundingBox/geo:asGeoJSON,:sandgate-golf-club/geo:hasCentroid/geo:asGeoJSON,points:/geo:hasBoundingBox/geo:asWKT,:queensland/geo:hasGeometry/geo:asWKT,:wyvenhoe/geo:hasGeometry/geo:asGeoJSON,:curlew-park/geo:hasCentroid/geo:asGeoJSON,:shorncliffe-point-1/geo:hasGeometry/geo:asGeoJSON,:shorncliffe-point-3/geo:hasBoundingBox/geo:asGeoJSON,:camerons-corner/geo:hasGeometry/geo:asWKT,:sandgate-golf-club/geo:hasCentroid/geo:asWKT,:australia/geo:hasBoundingBox/geo:asWKT,:shorncliffe-point-1/geo:hasBoundingBox/geo:asGeoJSON,:australia/geo:hasCentroid/geo:asGeoJSON,:shorncliffe-point-3/geo:hasBoundingBox/geo:asWKT,:australia/geo:hasCentroid/geo:asWKT
  - Shape &lt;http://www.opengis.net/def/geosparql/validator/S22-FeatureCollectionClass-member-feature&gt;: points:,polys:
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S17-gml-content&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S8a-asGeocode-geocodeLiteral&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S09-many-coordinateDimension-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S12-many-isSimple-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S16-wkt-content&gt;: :queensland/geo:hasGeometry,points:/geo:hasBoundingBox,:shorncliffe/geo:hasCentroid,:australia/geo:hasGeometry,:shorncliffe-point-3/geo:hasBoundingBox,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasBoundingBox,:shorncliffe-point-1/geo:hasGeometry,:shorncliffe/geo:hasBoundingBox,:curlew-park/geo:hasBoundingBox,:australia/geo:hasBoundingBox,:sandgate-golf-club/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:australia/geo:hasCentroid,dataset:/dcterms:spatial/geo:hasBoundingBox,polys:/geo:hasBoundingBox,:sandgate-golf-club/geo:hasBoundingBox,:queensland/geo:hasBoundingBox,:camerons-corner/geo:hasGeometry,:shorncliffe-point-2/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:sandgate-golf-club/geo:hasCentroid,:queensland/geo:hasCentroid,:shorncliffe-point-2/geo:hasCentroid,:curlew-park/geo:hasCentroid
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-c-hasDefaultGeometry-hasGeometry&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S15-many-hasSpatialAccuracy-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S21-dimension-coordinateDimension&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-b-hasGeometry-hasGeometry&gt;: :queensland/geo:hasGeometry,:sandgate-golf-club/geo:hasGeometry,:australia/geo:hasGeometry,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:camerons-corner/geo:hasGeometry,:shorncliffe-point-2/geo:hasGeometry,:wyvenhoe/geo:hasGeometry
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S23-GeometryCollectionClass-member-geometry&gt;: *none*
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S3-hasSerialization-literal&gt;: :sandgate-golf-club/geo:hasCentroid/geo:asGeoJSON,:queensland/geo:hasBoundingBox/geo:asWKT,:curlew-park/geo:hasCentroid/geo:asWKT,:shorncliffe-point-3/geo:hasBoundingBox/geo:asWKT,:curlew-park/geo:hasGeometry/geo:asGeoJSON,:sandgate-golf-club/geo:hasBoundingBox/geo:asWKT,:curlew-park/geo:hasBoundingBox/geo:asWKT,:australia/geo:hasGeometry/geo:asWKT,:sandgate-golf-club/geo:hasBoundingBox/geo:asGeoJSON,:queensland/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe/geo:hasCentroid/geo:asWKT,:shorncliffe-point-1/geo:hasBoundingBox/geo:asGeoJSON,:sandgate-golf-club/geo:hasCentroid/geo:asWKT,:curlew-park/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe/geo:hasCentroid/geo:asGeoJSON,:queensland/geo:hasCentroid/geo:asWKT,:sandgate-golf-club/geo:hasGeometry/geo:asWKT,:camerons-corner/geo:hasGeometry/geo:asWKT,:queensland/geo:hasGeometry/geo:asGeoJSON,:sandgate-golf-club/geo:hasGeometry/geo:asGeoJSON,points:/geo:hasBoundingBox/geo:asWKT,:australia/geo:hasCentroid/geo:asGeoJSON,:shorncliffe/geo:hasBoundingBox/geo:asWKT,:queensland/geo:hasCentroid/geo:asGeoJSON,:australia/geo:hasGeometry/geo:asGeoJSON,:shorncliffe-point-2/geo:hasGeometry/geo:asGeoJSON,:queensland/geo:hasGeometry/geo:asWKT,:shorncliffe/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe-point-1/geo:hasGeometry/geo:asWKT,:shorncliffe/geo:hasGeometry/geo:asWKT,:camerons-corner/geo:hasGeometry/geo:asGeoJSON,:curlew-park/geo:hasGeometry/geo:asWKT,:australia/geo:hasBoundingBox/geo:asWKT,:shorncliffe-point-3/geo:hasBoundingBox/geo:asGeoJSON,:wyvenhoe/geo:hasGeometry/geo:asWKT,:shorncliffe-point-2/geo:hasGeometry/geo:asWKT,:shorncliffe-point-1/geo:hasBoundingBox/geo:asWKT,:curlew-park/geo:hasCentroid/geo:asGeoJSON,:wyvenhoe/geo:hasGeometry/geo:asGeoJSON,dataset:/dcterms:spatial/geo:hasBoundingBox/geo:asGeoJSON,:australia/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe/geo:hasGeometry/geo:asGeoJSON,:australia/geo:hasCentroid/geo:asWKT,:shorncliffe-point-1/geo:hasGeometry/geo:asGeoJSON,dataset:/dcterms:spatial/geo:hasBoundingBox/geo:asWKT
- - Shape &lt;http://www.opengis.net/def/geosparql/validator/S18-geojson-content&gt;: :queensland/geo:hasGeometry,:shorncliffe/geo:hasCentroid,:australia/geo:hasGeometry,:shorncliffe-point-3/geo:hasBoundingBox,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasBoundingBox,:shorncliffe-point-1/geo:hasGeometry,:curlew-park/geo:hasCentroid,:shorncliffe/geo:hasBoundingBox,:curlew-park/geo:hasBoundingBox,:australia/geo:hasBoundingBox,:sandgate-golf-club/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:australia/geo:hasCentroid,dataset:/dcterms:spatial/geo:hasBoundingBox,:sandgate-golf-club/geo:hasBoundingBox,:camerons-corner/geo:hasGeometry,:queensland/geo:hasBoundingBox,:shorncliffe-point-2/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:sandgate-golf-club/geo:hasCentroid,:shorncliffe-point-2/geo:hasCentroid,:queensland/geo:hasCentroid
  - Shape &lt;http://www.opengis.net/def/geosparql/validator/S20-dggs-content&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-b-hasGeometry-hasGeometry&gt;: :shorncliffe-point-1/geo:hasGeometry,:camerons-corner/geo:hasGeometry,:queensland/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:australia/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:curlew-park/geo:hasGeometry,:sandgate-golf-club/geo:hasGeometry,:shorncliffe-point-2/geo:hasGeometry
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S24-SpatialObjectCollection-member-spatialObject&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S18-geojson-content&gt;: :shorncliffe/geo:hasBoundingBox,:queensland/geo:hasCentroid,:sandgate-golf-club/geo:hasCentroid,:australia/geo:hasGeometry,:queensland/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasBoundingBox,:shorncliffe-point-1/geo:hasGeometry,:curlew-park/geo:hasBoundingBox,:curlew-park/geo:hasCentroid,:shorncliffe-point-2/geo:hasCentroid,:australia/geo:hasBoundingBox,:camerons-corner/geo:hasGeometry,:queensland/geo:hasBoundingBox,:shorncliffe/geo:hasCentroid,:shorncliffe-point-3/geo:hasBoundingBox,dataset:/dcterms:spatial/geo:hasBoundingBox,:sandgate-golf-club/geo:hasBoundingBox,:australia/geo:hasCentroid,:sandgate-golf-club/geo:hasGeometry,:shorncliffe-point-2/geo:hasGeometry
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S09-many-coordinateDimension-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S10-many-dimension-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-d-defaultGeometry-hasGeometry&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S4-asWKT-wktLiteral&gt;: :queensland/geo:hasBoundingBox/geo:asWKT,:shorncliffe-point-1/geo:hasGeometry/geo:asWKT,:shorncliffe/geo:hasBoundingBox/geo:asWKT,:shorncliffe-point-2/geo:hasGeometry/geo:asWKT,:curlew-park/geo:hasCentroid/geo:asWKT,:shorncliffe/geo:hasCentroid/geo:asWKT,:curlew-park/geo:hasGeometry/geo:asWKT,:curlew-park/geo:hasBoundingBox/geo:asWKT,:queensland/geo:hasCentroid/geo:asWKT,points:/geo:hasBoundingBox/geo:asWKT,:queensland/geo:hasGeometry/geo:asWKT,:shorncliffe/geo:hasGeometry/geo:asWKT,:shorncliffe-point-1/geo:hasBoundingBox/geo:asWKT,:sandgate-golf-club/geo:hasGeometry/geo:asWKT,:camerons-corner/geo:hasGeometry/geo:asWKT,:sandgate-golf-club/geo:hasCentroid/geo:asWKT,:australia/geo:hasBoundingBox/geo:asWKT,:australia/geo:hasGeometry/geo:asWKT,dataset:/dcterms:spatial/geo:hasBoundingBox/geo:asWKT,:sandgate-golf-club/geo:hasBoundingBox/geo:asWKT,:shorncliffe-point-3/geo:hasBoundingBox/geo:asWKT,:wyvenhoe/geo:hasGeometry/geo:asWKT,:australia/geo:hasCentroid/geo:asWKT
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S16-wkt-content&gt;: :shorncliffe/geo:hasBoundingBox,points:/geo:hasBoundingBox,:queensland/geo:hasCentroid,:sandgate-golf-club/geo:hasCentroid,:australia/geo:hasGeometry,:queensland/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasBoundingBox,:shorncliffe-point-1/geo:hasGeometry,:curlew-park/geo:hasBoundingBox,:curlew-park/geo:hasCentroid,polys:/geo:hasBoundingBox,:shorncliffe-point-2/geo:hasCentroid,:australia/geo:hasBoundingBox,:camerons-corner/geo:hasGeometry,:queensland/geo:hasBoundingBox,:shorncliffe/geo:hasCentroid,:shorncliffe-point-3/geo:hasBoundingBox,dataset:/dcterms:spatial/geo:hasBoundingBox,:sandgate-golf-club/geo:hasBoundingBox,:australia/geo:hasCentroid,:sandgate-golf-club/geo:hasGeometry,:shorncliffe-point-2/geo:hasGeometry
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-a-Geometry&gt;: :shorncliffe/geo:hasBoundingBox,points:/geo:hasBoundingBox,:queensland/geo:hasCentroid,:sandgate-golf-club/geo:hasCentroid,:australia/geo:hasGeometry,:queensland/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasBoundingBox,:shorncliffe-point-1/geo:hasGeometry,:curlew-park/geo:hasBoundingBox,:curlew-park/geo:hasCentroid,polys:/geo:hasBoundingBox,:shorncliffe-point-2/geo:hasCentroid,:australia/geo:hasBoundingBox,:camerons-corner/geo:hasGeometry,:queensland/geo:hasBoundingBox,:shorncliffe/geo:hasCentroid,:shorncliffe-point-3/geo:hasBoundingBox,dataset:/dcterms:spatial/geo:hasBoundingBox,:sandgate-golf-club/geo:hasBoundingBox,:australia/geo:hasCentroid,:sandgate-golf-club/geo:hasGeometry,:shorncliffe-point-2/geo:hasGeometry
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S12-many-isSimple-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S19-kml-content&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S14-many-hasSpatialResolution-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S23-GeometryCollectionClass-member-geometry&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S21-dimension-coordinateDimension&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S1-hasGeometry-hasSerialization&gt;: :shorncliffe/geo:hasBoundingBox,:queensland/geo:hasCentroid,:australia/geo:hasGeometry,:wyvenhoe/geo:hasGeometry,:curlew-park/geo:hasGeometry,:shorncliffe-point-1/geo:hasBoundingBox,:shorncliffe-point-1/geo:hasGeometry,:curlew-park/geo:hasBoundingBox,dataset:/dcterms:spatial/geo:hasBoundingBox,polys:/geo:hasBoundingBox,:sandgate-golf-club/geo:hasGeometry,:shorncliffe-point-2/geo:hasGeometry,points:/geo:hasBoundingBox,:sandgate-golf-club/geo:hasCentroid,:queensland/geo:hasGeometry,:shorncliffe/geo:hasGeometry,:curlew-park/geo:hasCentroid,:shorncliffe-point-2/geo:hasCentroid,:australia/geo:hasBoundingBox,:camerons-corner/geo:hasGeometry,:queensland/geo:hasBoundingBox,:shorncliffe/geo:hasCentroid,:shorncliffe-point-3/geo:hasBoundingBox,:sandgate-golf-club/geo:hasBoundingBox,:australia/geo:hasCentroid
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S13-many-spatialDimension-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S6-asGeoJSON-geoJSONLiteral&gt;: :australia/geo:hasBoundingBox/geo:asGeoJSON,:sandgate-golf-club/geo:hasGeometry/geo:asGeoJSON,:shorncliffe/geo:hasCentroid/geo:asGeoJSON,:queensland/geo:hasCentroid/geo:asGeoJSON,:curlew-park/geo:hasGeometry/geo:asGeoJSON,:camerons-corner/geo:hasGeometry/geo:asGeoJSON,:curlew-park/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe/geo:hasBoundingBox/geo:asGeoJSON,:sandgate-golf-club/geo:hasCentroid/geo:asGeoJSON,dataset:/dcterms:spatial/geo:hasBoundingBox/geo:asGeoJSON,:wyvenhoe/geo:hasGeometry/geo:asGeoJSON,:queensland/geo:hasGeometry/geo:asGeoJSON,:curlew-park/geo:hasCentroid/geo:asGeoJSON,:queensland/geo:hasBoundingBox/geo:asGeoJSON,:australia/geo:hasGeometry/geo:asGeoJSON,:shorncliffe-point-1/geo:hasGeometry/geo:asGeoJSON,:shorncliffe-point-3/geo:hasBoundingBox/geo:asGeoJSON,:shorncliffe-point-2/geo:hasGeometry/geo:asGeoJSON,:shorncliffe-point-1/geo:hasBoundingBox/geo:asGeoJSON,:australia/geo:hasCentroid/geo:asGeoJSON,:shorncliffe/geo:hasGeometry/geo:asGeoJSON,:sandgate-golf-club/geo:hasBoundingBox/geo:asGeoJSON
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S2-c-hasDefaultGeometry-hasGeometry&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S8-asDGGS-dggsLiteral&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S8a-asGeocode-geocodeLiteral&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;http://www.opengis.net/def/geosparql/validator/S17-gml-content&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -1638,10 +1638,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/classes/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/classes/geometry/S2-c-hasDefaultGeometry-hasGeometry&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/classes/geometry/S2-d-defaultGeometry-hasGeometry&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/classes/geometry/S2-b-hasGeometry-hasGeometry&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/classes/geometry/S2-d-defaultGeometry-hasGeometry&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/classes/geometry/S2-a-Geometry&gt;: ex:MyGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/classes/geometry/S2-c-hasDefaultGeometry-hasGeometry&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/classes/geometry/S1-hasGeometry-hasSerialization&gt;: ex:MyGeom
 </div>
                                                     </div>
@@ -1929,7 +1929,7 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/feature/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/feature/S1-hasGeometry-hasSerialization&gt;: &lt;http://example.com/geometry/b&gt;,&lt;http://example.com/geometry/b&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/feature/S1-hasGeometry-hasSerialization&gt;: &lt;http://example.com/geometry/b&gt;/geo:hasGeometry,&lt;http://example.com/geometry/b&gt;
 </div>
                                                     </div>
                                                 </div>
@@ -2271,10 +2271,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: &lt;http://should-be-a-literal.com/thing/x&gt;
 </div>
                                                     </div>
@@ -2313,10 +2313,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: &lt;http://example.com/feature/a&gt;/geo:hasGeometry/geo:asWKT
 </div>
                                                     </div>
@@ -2362,16 +2362,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one-sub&gt;
-  Focus node: _:n79cbf4d51809452ebb74d382a1e7330eb1
+  Focus node: _:n39e57e23780e4d09a432c4c53ceba875b1
   Result path: geo:isEmpty
   Message: A geo:Geometry node should have maximum of one outgoing geo:isEmpty property.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2410,10 +2410,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2459,16 +2459,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one-sub&gt;
-  Focus node: _:n6ba5961d7d6441238cae02121a060a02b1
+  Focus node: _:naab0aee88de24538ac1d629e0809cb77b1
   Result path: geo:isSimple
   Message: A geo:Geometry node should have a maximum one outgoing geo:isSimple property.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2507,10 +2507,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2556,16 +2556,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one-sub&gt;
-  Focus node: _:n21490b853dc4492994f888c5570904a7b1
+  Focus node: _:n6c43c5f011fd4e0b952f5e4f3d83ac58b1
   Result path: geo:hasSpatialAccuracy
   Message: A geo:Geometry node should have maximum of one outgoing geo:hasSpatialAccuracy property.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2611,16 +2611,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasMetricSpatialAccuracy-one-sub&gt;
-  Focus node: _:n8560a63b4d5a4e6681ec89aa2f0a8fefb1
+  Focus node: _:na2de8429a6c0474db5ed1c5778e4ee00b1
   Result path: geo:hasMetricSpatialAccuracy
   Message: A geo:Geometry node should have maximum of one outgoing geo:hasMetricSpatialAccuracy.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2659,10 +2659,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2708,16 +2708,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one-sub&gt;
-  Focus node: _:ne81dd4fbfff1402d88ace6654ecebd79b1
+  Focus node: _:n88ca20b5cc6f407b8f7f1c7dfe2cebb7b1
   Result path: geo:hasSpatialResolution
   Message: A geo:Geometry node should have maximum of one outgoing geo:hasSpatialResolution property.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2763,16 +2763,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasMetricSpatialResolution-one-sub&gt;
-  Focus node: _:n506fd46b1a6a46c18d3d2284a423285ab1
+  Focus node: _:n518bfcf8b62e491ba417ece1bec3af9ab1
   Result path: geo:hasMetricSpatialResolution
   Message: A geo:Geometry node should have maximum of one outgoing geo:hasMetricSpatialResolution property.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2811,10 +2811,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: *none*
 </div>
                                                     </div>
@@ -2861,10 +2861,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: ex:MyGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: ex:MyGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: ex:MyGeom/geo:asWKT
 </div>
                                                     </div>
@@ -2911,10 +2911,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: ex:MyGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: ex:MyGeom/geo:asWKT
 </div>
                                                     </div>
@@ -2961,10 +2961,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: ex:MyGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: ex:MyGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: ex:MyGeom/geo:asWKT
 </div>
                                                     </div>
@@ -3011,10 +3011,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S15-many-hasSpatialAccuracy-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S14-many-hasSpatialResolution-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S11-many-isEmpty-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S12-many-isSimple-one&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/S3-hasSerialization-literal&gt;: ex:MyPlaceGeom/geo:hasSerialization
 </div>
                                                     </div>
@@ -3085,16 +3085,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one-sub&gt;
-  Focus node: _:nbcedc725575b47c5af67296a5edd2ef1b1
+  Focus node: _:n833bbdbc3683427c8872f30d021cc561b1
   Result path: geo:coordinateDimension
   Message: A geo:Geometry node should have maximum of one outgoing geo:coordinateDimension property.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-y&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-y&gt;/geo:hasGeometry
 </div>
                                                     </div>
                                                 </div>
@@ -3132,10 +3132,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
 </div>
                                                     </div>
                                                 </div>
@@ -3180,16 +3180,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one-sub&gt;
-  Focus node: _:n7d597a8084fd47fc9e6f5f9cc38e91b5b1
+  Focus node: _:n5cd882ff874d4d1bb1eddfbefd67d5a7b1
   Result path: geo:dimension
   Message: A geo:Geometry node should have maximum of one outgoing geo:dimension property.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3227,10 +3227,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3275,16 +3275,16 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:MaxCountConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one-sub&gt;
-  Focus node: _:n6343f1b414a747b1becc777b91c8214fb1
+  Focus node: _:nbba2252ebeae429c81a13caee13a3fcbb1
   Result path: geo:spatialDimension
   Message: A geo:Geometry node should have maximum of one outgoing geo:spatialDimension property.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3322,10 +3322,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3371,10 +3371,10 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/geometry/dimension/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: ex:dimension_example
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: ex:dimension_example
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: ex:dimension_example
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S13-many-spatialDimension-one&gt;: ex:dimension_example
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S21-dimension-coordinateDimension&gt;: ex:dimension_example
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S10-many-dimension-one&gt;: ex:dimension_example
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/geometry/dimension/S09-many-coordinateDimension-one&gt;: ex:dimension_example
 </div>
                                                     </div>
                                                 </div>
@@ -3437,17 +3437,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asDGGS
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asDGGS
 </div>
                                                     </div>
                                                 </div>
@@ -3492,7 +3492,7 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:PatternConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content-sub-start&gt;
-  Focus node: _:n2900bf64110b4ee79313153fb0e433d0b1
+  Focus node: _:nfb497d8a36184884b16796dca8d531e0b1
   Result path: geo:asGeoJSON
   Value: &quot;&quot;&quot;\r
             &lt;gml:Point\r
@@ -3505,17 +3505,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asGeoJSON
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asGeoJSON
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3553,17 +3553,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asGeoJSON
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asGeoJSON
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3608,24 +3608,24 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:PatternConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content-sub-start&gt;
-  Focus node: _:nfb1779741d584772b9169bcac2306438b1
+  Focus node: _:n79de6abae24f418f8252c22f5c0db5bbb1
   Result path: geo:asGML
   Value: &quot;{\&quot;type\&quot;: \&quot;Point\&quot;, \&quot;coordinates\&quot;: [-83.38,33.95]}&quot;^^geo:gmlLiteral
   Message: The content of an RDF literal with an incoming geo:asGML relation must conform to a well-formed GML geometry XML string, as defined by its official specification.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asGML
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asGML
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3663,17 +3663,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asGML
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asGML
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3718,24 +3718,24 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:PatternConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content-sub-start&gt;
-  Focus node: _:n0dbd699154544b8db519ca64c3859c76b1
+  Focus node: _:n6569f7a95dc04659a90a731a84953d36b1
   Result path: geo:asKML
   Value: &quot;{\&quot;type\&quot;: \&quot;Point\&quot;, \&quot;coordinates\&quot;: [-83.38,33.95]}&quot;^^geo:kmlLiteral
   Message: The content of an RDF literal with an incoming geo:asKML relation must conform to a well-formed KML geometry XML string, as defined by its official specification.</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asKML
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3773,17 +3773,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asKML
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3828,24 +3828,24 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl text-danger">Violation (sh:PatternConstraintComponent):
   Source shape: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content-sub-start&gt;
-  Focus node: _:n8bb57517d1054f5a822fd551ac42684ab1
+  Focus node: _:nb93abfeee4084ad4b9798f27e4db6dc0b1
   Result path: geo:asWKT
   Value: &quot;xPOINT (153.084230 -27.322738)&quot;^^geo:wktLiteral
   Message: The content of an RDF literal with an incoming geo:asWKT relation must conform to a well-formed WKT string, as defined by its official specification (Simple Features Access).</div>
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asWKT
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3897,17 +3897,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;http://example.com/geometry/a&gt;
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;http://example.com/geometry/a&gt;
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: &lt;http://example.com/geometry/a&gt;/geo:asWKT
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;http://example.com/geometry/a&gt;
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;http://example.com/geometry/a&gt;
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -3966,17 +3966,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;http://example.com/geometry/a&gt;
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;http://example.com/geometry/a&gt;
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: &lt;http://example.com/geometry/a&gt;/geo:asWKT
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;http://example.com/geometry/a&gt;
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;http://example.com/geometry/a&gt;
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -4027,17 +4027,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;http://example.com/geometry/a&gt;
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;http://example.com/geometry/a&gt;
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: &lt;http://example.com/geometry/a&gt;/geo:asWKT,&lt;http://example.com/geometry/a&gt;/geo:asWKT
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;http://example.com/geometry/a&gt;
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;http://example.com/geometry/a&gt;
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -4075,17 +4075,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry/geo:asWKT
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/tests/feature-x&gt;/geo:hasGeometry
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -4131,17 +4131,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: my:AExactGeom
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: my:AExactGeom/geo:asWKT
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -4187,17 +4187,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: my:AExactGeom/geo:asGML
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: my:AExactGeom
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: my:AExactGeom/geo:asGML
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -4243,17 +4243,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: my:AExactGeom
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: my:AExactGeom/geo:asKML
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -4299,17 +4299,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: my:AExactGeom
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: my:AExactGeom/geo:asGeoJSON
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: my:AExactGeom/geo:asGeoJSON
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -4355,17 +4355,17 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/serializations/rules.shacl:
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: my:AExactGeom
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S4-asWKT-wktLiteral&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: my:AExactGeom/geo:asDGGS
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
- - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
  - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S7-asKML-kmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S20-dggs-content&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S18-geojson-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S1-hasGeometry-hasSerialization&gt;: my:AExactGeom
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S5-asGML-gmlLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S6-asGeoJSON-geoJSONLiteral&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S19-kml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S17-gml-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S16-wkt-content&gt;: *none*
+ - Shape &lt;file:///github/workspace/_sources/vocabulary/properties/serializations/S8-asDGGS-dggsLiteral&gt;: my:AExactGeom/geo:asDGGS
 </div>
                                                     </div>
                                                 </div>
@@ -4633,13 +4633,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -4677,13 +4677,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -4727,13 +4727,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -4771,13 +4771,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -4821,13 +4821,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -4865,13 +4865,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -4909,13 +4909,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehInside: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehContains: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehOverlap: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehCovers: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehDisjoint: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehMeet: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehEquals: ex:MyPlace,ex:MyPlace2
 </div>
                                                     </div>
                                                 </div>
@@ -4953,13 +4953,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -4997,13 +4997,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5049,13 +5049,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5138,13 +5138,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5227,13 +5227,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5316,13 +5316,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5405,13 +5405,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehInside: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehContains: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehOverlap: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehCovers: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehDisjoint: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehMeet: ex:MyPlace,ex:MyPlace2
+ - Shape geov:shehEquals: ex:MyPlace,ex:MyPlace2
 </div>
                                                     </div>
                                                 </div>
@@ -5494,13 +5494,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5583,13 +5583,13 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/egenhofer/rules.shacl:
- - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
- - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
  - Shape geov:shehInside: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehContains: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehOverlap: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehCovers: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehMeet: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shehEquals: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5695,14 +5695,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5740,14 +5740,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5785,14 +5785,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5836,14 +5836,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5881,14 +5881,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5926,14 +5926,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -5971,14 +5971,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6016,14 +6016,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6069,14 +6069,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6159,14 +6159,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6249,14 +6249,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6339,14 +6339,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6429,14 +6429,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6519,14 +6519,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/rcc8/rules.shacl:
- - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8dc: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8po: ex:MyPlace2,ex:MyPlace
- - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
  - Shape geov:shrcc8ntppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tppi: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ec: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8ntpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8tpp: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shrcc8eq: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6626,14 +6626,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6677,14 +6677,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6722,14 +6722,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6773,14 +6773,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6818,14 +6818,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6863,14 +6863,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6908,14 +6908,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -6953,14 +6953,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -7006,14 +7006,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -7096,14 +7096,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -7186,14 +7186,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -7276,14 +7276,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -7366,14 +7366,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
@@ -7456,14 +7456,14 @@ Bad syntax (Prefix &quot;geov:&quot; not bound) at ^ in:
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for _sources/vocabulary/properties/topology/sf/rules.shacl:
- - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfWithin: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfTouches: ex:MyPlace2,ex:MyPlace
- - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfEquals: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfOverlaps: ex:MyPlace2,ex:MyPlace
  - Shape geov:shsfIntersects: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfCrosses: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfDisjoint: ex:MyPlace2,ex:MyPlace
+ - Shape geov:shsfContains: ex:MyPlace2,ex:MyPlace
 </div>
                                                     </div>
                                                 </div>
